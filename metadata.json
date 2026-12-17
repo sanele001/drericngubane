@@ -1,0 +1,6 @@
+{
+  "name": "Dr Eric D Ngubane & Partners",
+  "description": "Comprehensive Xray, Ultrasound and GP Services in Durban.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
